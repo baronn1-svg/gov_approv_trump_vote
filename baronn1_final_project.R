@@ -84,9 +84,4 @@ summary(linear_relationship_rep)
 abline(linear_relationship_rep, col = "red", lwd = 2)
 
 
-# P-value for Democratic Governors
-cor.test(democrat$gov_approv, democrat$trump_share)
-
-# P-value for Republican Governors
-cor.test(republican$gov_approv, republican$trump_share)
 
