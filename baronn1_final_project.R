@@ -83,5 +83,9 @@ summary(linear_relationship_rep)
 # 4. Add the red regression line to the active scatter plot
 abline(linear_relationship_rep, col = "red", lwd = 2)
 
+# residual plot
+hist(residuals(linear_relationship_dem))
+hist(residuals(linear_relationship_rep))
+
 
 
